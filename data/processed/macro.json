@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30",
+  "generated_at": "2026-12-31",
   "china": {
     "cpi": {
       "label": "CPI 同比",
@@ -15,8 +15,8 @@
     },
     "pmi": {
       "label": "制造业 PMI",
-      "value": 49.4,
-      "period": "2026年11",
+      "value": 49.5,
+      "period": "2026年12",
       "unit": ""
     },
     "m1": {
